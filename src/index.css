@@ -1,0 +1,165 @@
+/* ------------------------------
+   GOOGLE FONT
+--------------------------------*/
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+
+/* ------------------------------
+   ROOT VARIABLES
+--------------------------------*/
+:root {
+  --glass-bg: rgba(255, 255, 255, 0.06);
+  --glass-border: rgba(255, 255, 255, 0.14);
+  --accent: #8b5cf6;
+  --neon: #00e5ff;
+  --card-radius: 18px;
+}
+
+
+/* ------------------------------
+   GLOBAL
+--------------------------------*/
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, #060b1a, #0e1a2b, #051627);
+  min-height: 100vh;
+  color: #fff;
+  overflow-x: hidden;
+}
+
+.app {
+  min-height: 100vh;
+  padding: 40px 0;
+}
+
+
+/* ------------------------------
+   GLASS CARD
+--------------------------------*/
+.glass {
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(10px);
+  border-radius: var(--card-radius);
+  padding: 24px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35);
+}
+
+
+/* ------------------------------
+   NEON TEXT / BUTTONS
+--------------------------------*/
+.neon {
+  color: var(--neon);
+  font-weight: 700;
+  text-shadow: 0 0 10px rgba(0, 229, 255, 0.25),
+    0 0 25px rgba(0, 229, 255, 0.12);
+}
+
+.neon-text {
+  background: linear-gradient(90deg, var(--neon), #a78bfa);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.neon-btn {
+  background: linear-gradient(90deg, #8b5cf6, #00e5ff);
+  border: none;
+  color: #fff;
+  padding: 12px 22px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+  box-shadow: 0 8px 24px rgba(0, 229, 255, 0.18);
+}
+
+.neon-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 24px rgba(0, 229, 255, 0.32);
+}
+
+
+/* ------------------------------
+   OPTIONS LIST (Quiz)
+--------------------------------*/
+.list-group-item.option {
+  background: rgba(255, 255, 255, 0.04);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  margin-bottom: 10px;
+  padding: 14px 18px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.list-group-item.option:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+}
+
+.list-group-item.option.selected {
+  border-color: var(--accent);
+  box-shadow: 0 6px 20px rgba(139, 92, 246, 0.25);
+}
+
+
+/* ------------------------------
+   NAVBAR
+--------------------------------*/
+.navbar {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.navbar .navbar-brand {
+  color: #fff;
+  font-weight: 700;
+}
+
+.btn-toggle {
+  background: linear-gradient(90deg, #0ea5e9, #7c3aed);
+  color: #fff !important;
+  border-radius: 999px;
+  border: none;
+  font-weight: 600;
+  padding: 6px 18px;
+}
+
+
+/* ------------------------------
+   TIMER
+--------------------------------*/
+.timer {
+  text-align: right;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+
+/* ------------------------------
+   DESKTOP ALIGNMENT FIX
+--------------------------------*/
+
+.container {
+  max-width: 850px;         /* better desktop width */
+  margin: auto;             /* centers everything */
+  padding: 20px;
+}
+
+
+/* ------------------------------
+   RESPONSIVE
+--------------------------------*/
+@media (max-width: 768px) {
+  .container {
+    padding: 14px;
+  }
+  .timer {
+    text-align: center;
+    margin-bottom: 10px;
+  }
+}
